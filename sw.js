@@ -1,5 +1,5 @@
-/* VOLLIX 3.0: offline application shell only. Match data remains in localStorage. */
-const VERSION = '3.0';
+/* VOLLIX 3.1: offline application shell only. Match data remains in localStorage. */
+const VERSION = '3.1';
 const SCOPE = self.registration.scope;
 const CACHE_PREFIX = 'vollix-shell-' + SCOPE + '-';
 const CACHE = CACHE_PREFIX + VERSION;
